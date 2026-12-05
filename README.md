@@ -23,7 +23,6 @@ and a few small features that make a big collection feel like yours.
 
 <p align="center">
   <img src="img/now-playing.jpg" width="230" alt="Now Playing: bit-perfect USB output with word-by-word lyrics">
-  <img src="img/timeline.jpg" width="230" alt="Listening timeline">
   <img src="img/library.jpg" width="230" alt="Library">
 </p>
 
